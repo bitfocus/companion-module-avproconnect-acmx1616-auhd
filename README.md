@@ -1,8 +1,16 @@
 # companion-module-avproconnect-acmx1616-auhd
-See HELP.md and LICENSE
 
-**V0.0.1**
-* Provides essential control over TCP, for more info look in HELP.md
+Bitfocus Companion module. Controls an AVProConnect AC-MX1616-AUHD matrix switcher.
 
-**V1.0.0.**
-* Added presets for all functions 
+See [HELP.md](./companion/HELP.md), [CHANGELOG.md](./companion/CHANGELOG.md) and [LICENSE](./LICENSE).
+
+## Development
+
+Requires Node.js 26 and Yarn 4 (via corepack).
+
+```sh
+yarn install
+yarn format    # prettier
+yarn test
+yarn package   # build the module package
+```
