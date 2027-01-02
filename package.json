@@ -1,26 +1,34 @@
 {
 	"name": "avproconnect-acmx1616-auhd",
-	"version": "1.0.1",
-	"api_version": "1.0.0",
-	"description": "AVProconnect AC-MX1616-AUHD",
-	"keywords": [
-		"Matrix"
-	],
-	"manufacturer": "AVProconnect",
-	"product": " AC-MX1616-AUHD",
-	"shortname": "AC-MX1616",
-	"homepage": "https://github.com/bitfocus/companion-module-avproconnect-acmx1616-auhd#readme",
-	"main": "index.js",
+	"version": "2.0.0",
+	"main": "src/main.js",
+	"type": "module",
 	"scripts": {
-		"test": "echo \"Error: no test specified\" && exit 1"
+		"format": "prettier -w .",
+		"package": "companion-module-build",
+		"test": "node --test"
+	},
+	"author": "Andreas H. Thomsen <mc-hauge@hotmail.com>",
+	"license": "MIT",
+	"homepage": "https://github.com/bitfocus/companion-module-avproconnect-acmx1616-auhd#readme",
+	"bugs": {
+		"url": "https://github.com/bitfocus/companion-module-avproconnect-acmx1616-auhd/issues"
 	},
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/bitfocus/companion-module-avproconnect-acmx1616-auhd.git"
 	},
-	"author": "Andreas H. Thomsen <mc-hauge@hotmail.com>",
-	"license": "MIT",
-	"bugs": {
-		"url": "https://github.com/bitfocus/companion-module-avproconnect-acmx1616-auhd/issues"
-	}
+	"engines": {
+		"node": "^26",
+		"yarn": "^4"
+	},
+	"dependencies": {
+		"@companion-module/base": "~2.2.2"
+	},
+	"devDependencies": {
+		"@companion-module/tools": "^3.2.2",
+		"prettier": "^3.9.9"
+	},
+	"prettier": "@companion-module/tools/.prettierrc.json",
+	"packageManager": "yarn@4.18.1"
 }
